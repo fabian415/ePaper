@@ -16,8 +16,8 @@
 
 {% tabs %}
 {% tab title="DeviceOn/ePaper" %}
-Ubuntu 20.04 Installer: [v3.2.10](https://advantecho365-my.sharepoint.com/personal/homer_wang_advantech_com/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fhomer%5Fwang%5Fadvantech%5Fcom%2FDocuments%2F%23DeviceOn%5FePaper%20Os%20image%20relate%2F3%2E2%2E10%20Ubuntu20%2E04%20Installation%20Package\&ct=1777357611223\&or=Teams%2DHL\&ga=1\&LOF=1)\
-Ubuntu 22.04 Installer: [v3.2.10](https://advantecho365-my.sharepoint.com/personal/homer_wang_advantech_com/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fhomer%5Fwang%5Fadvantech%5Fcom%2FDocuments%2F%23DeviceOn%5FePaper%20Os%20image%20relate%2F3%2E2%2E10%20Ubuntu22%2E04%20Installation%20Package\&ct=1777357657619\&or=Teams%2DHL\&ga=1\&LOF=1)
+Ubuntu 20.04 Installer: [v3.2.16](https://advantecho365-my.sharepoint.com/:u:/r/personal/homer_wang_advantech_com/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fhomer%5Fwang%5Fadvantech%5Fcom%2FDocuments%2F%23DeviceOn%5FePaper%20Os%20image%20relate%2F%23%23The%5Fnewest%2FDeviceOnEPDInstaller%5Fu2204%5F3%2E2%2E16%2Etar%2Egz\&parent=%2Fpersonal%2Fhomer%5Fwang%5Fadvantech%5Fcom%2FDocuments%2F%23DeviceOn%5FePaper%20Os%20image%20relate%2F%23%23The%5Fnewest\&share=cQqbFCHrILJwQLz8ZmAl4nnCEgUDj7qgOBa3rDhQgU4EuAWr5A)\
+Ubuntu 22.04 Installer: [v3.2.16](https://advantecho365-my.sharepoint.com/:u:/r/personal/homer_wang_advantech_com/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fhomer%5Fwang%5Fadvantech%5Fcom%2FDocuments%2F%23DeviceOn%5FePaper%20Os%20image%20relate%2F%23%23The%5Fnewest%2FDeviceOnEPDInstaller%5Fu2204%5F3%2E2%2E16%2Etar%2Egz\&parent=%2Fpersonal%2Fhomer%5Fwang%5Fadvantech%5Fcom%2FDocuments%2F%23DeviceOn%5FePaper%20Os%20image%20relate%2F%23%23The%5Fnewest\&share=cQqbFCHrILJwQLz8ZmAl4nnCEgUDj7qgOBa3rDhQgU4EuAWr5A)
 {% endtab %}
 {% endtabs %}
 
